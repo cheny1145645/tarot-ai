@@ -1,0 +1,20 @@
+# 塔罗牌AI后端
+# 参考 legal-rag 异步化设计，适配8G显存
+
+fastapi
+uvicorn
+python-multipart
+requests
+pydantic
+pydantic-settings
+
+# 文档解析 —— 扩展知识库
+pymupdf          # PDF 解析（PyMuPDF，支持多列、图片文字）
+python-docx      # Word 文档解析（.docx）
+
+# 视频采集（可选，用到时再安装）
+# yt-dlp          # 视频下载（pip install yt-dlp）
+# faster-whisper  # 语音转写（pip install faster-whisper）
+# ffmpeg          # 音频提取（需系统级安装，不是pip）
+
+
